@@ -1,0 +1,29 @@
+# 编译产物
+MDK-ARM/STM/
+MDK-ARM/Objects/
+MDK-ARM/Listings/
+*.o
+*.d
+*.crf
+*.axf
+*.map
+*.hex
+*.lst
+*.dep
+
+# 日志
+build.log
+flash.log
+
+# 编辑器
+.vscode/
+.idea/
+*.uvguix.*
+
+# 系统
+Thumbs.db
+.DS_Store
+
+# 大文件（视频放 Releases，不进仓库）
+*.mp4
+*.avi
